@@ -127,7 +127,7 @@ function PostDetail({ postData, detail, lang, allPostsInOtherLang }: IProps) {
       },
       "description": postData.description || "",
       "image": postData.thumbnail || "",
-      "url": `https://headf1rst.github.io/log/${lang}/${postData.id}`,
+      "url": `https://headf1rst.github.io/log/${lang}/${postData.id}/`,
       "keywords": tags.join(", "),
       "inLanguage": lang === "ko" ? "ko-KR" : "en-US",
       "about": tags.map(tag => ({ "@type": "Thing", "name": tag })),
@@ -142,7 +142,7 @@ function PostDetail({ postData, detail, lang, allPostsInOtherLang }: IProps) {
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": `https://headf1rst.github.io/log/${lang}/${postData.id}`
+        "@id": `https://headf1rst.github.io/log/${lang}/${postData.id}/`
       }
     };
 
@@ -154,13 +154,13 @@ function PostDetail({ postData, detail, lang, allPostsInOtherLang }: IProps) {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": `https://headf1rst.github.io/log/${lang}`
+          "item": `https://headf1rst.github.io/log/${lang}/`
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": postData.title,
-          "item": `https://headf1rst.github.io/log/${lang}/${postData.id}`
+          "item": `https://headf1rst.github.io/log/${lang}/${postData.id}/`
         }
       ]
     };
@@ -216,17 +216,18 @@ function PostDetail({ postData, detail, lang, allPostsInOtherLang }: IProps) {
         <meta property="og:title" content={postData.title} />
         <meta
           property="og:url"
-          content={`https://headf1rst.github.io/log/${lang}/${postData.id}`}
+          content={`https://headf1rst.github.io/log/${lang}/${postData.id}/`}
         />
+        <link rel="canonical" href={`https://headf1rst.github.io/log/${lang}/${postData.id}/`} />
         <meta property="og:type" content="blog" />
         <meta property="og:image" content={postData.thumbnail} />
         <meta property="og:description" content={postData.description} />
 
-        <link rel="alternate" hrefLang="ko" href={`https://headf1rst.github.io/log/ko/${postData.id}`} />
+        <link rel="alternate" hrefLang="ko" href={`https://headf1rst.github.io/log/ko/${postData.id}/`} />
         {translationPost && (
-          <link rel="alternate" hrefLang="en" href={`https://headf1rst.github.io/log/en/${translationPost.id}`} />
+          <link rel="alternate" hrefLang="en" href={`https://headf1rst.github.io/log/en/${translationPost.id}/`} />
         )}
-        <link rel="alternate" hrefLang="x-default" href={`https://headf1rst.github.io/log/ko/${postData.id}`}/>
+        <link rel="alternate" hrefLang="x-default" href={`https://headf1rst.github.io/log/ko/${postData.id}/`}/>
 
         {generateJsonLd()}
       </Head>
