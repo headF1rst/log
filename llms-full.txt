@@ -2,7 +2,7 @@
 
 > This file contains all blog posts in full markdown format.
 > Optimized for AI systems and language models.
-> Generated: 2026-10-01T00:44:01.331Z
+> Generated: 2026-12-27T15:27:11.132Z
 
 ---
 
