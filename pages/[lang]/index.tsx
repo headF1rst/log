@@ -108,7 +108,7 @@ const Home = ({ allPostsData, allTags, profileData, lang }: IProps) => {
         <meta property="og:title" content={meta.name} />
         <meta property="og:url" content={`https://headf1rst.github.io/log/${lang}`} />
         <meta property="og:type" content="blog" />
-        <meta property="og:image" content="https://i.imgur.com/JtjOEf3.png" />
+        <meta property="og:image" content="https://headf1rst.github.io/log/og-image.png" />
         <meta property="og:description" content={meta.description} />
 
         <link rel="alternate" hrefLang="ko" href="https://headf1rst.github.io/log/ko" />

@@ -137,7 +137,7 @@ function PostDetail({ postData, detail, lang, allPostsInOtherLang }: IProps) {
         "name": "JustAnotherBlog",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://i.imgur.com/JtjOEf3.png"
+          "url": "https://headf1rst.github.io/log/og-image.png"
         }
       },
       "mainEntityOfPage": {

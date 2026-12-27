@@ -20,19 +20,18 @@ function MyApp({ Component, pageProps }: AppProps) {
         <link
           rel="apple-touch-icon"
           sizes="180x180"
-          href="https://i.imgur.com/DP8b7FU.png"
+          href={`${basePath}/apple-touch-icon.png`}
         />
         <link
           rel="icon"
           type="image/png"
-          sizes="32x32"
-          href="https://i.imgur.com/DP8b7FU.png"
+          sizes="192x192"
+          href={`${basePath}/icon-192.png`}
         />
         <link
           rel="icon"
-          type="image/png"
-          sizes="16x16"
-          href="https://i.imgur.com/DP8b7FU.png"
+          sizes="16x16 32x32 48x48"
+          href={`${basePath}/favicon.ico`}
         />
         <link rel="manifest" href={`${basePath}/site.webmanifest`} />
         <link
