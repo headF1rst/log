@@ -106,14 +106,15 @@ const Home = ({ allPostsData, allTags, profileData, lang }: IProps) => {
         <meta name="author" content="Sanha Ko" />
 
         <meta property="og:title" content={meta.name} />
-        <meta property="og:url" content={`https://headf1rst.github.io/log/${lang}`} />
+        <meta property="og:url" content={`https://headf1rst.github.io/log/${lang}/`} />
+        <link rel="canonical" href={`https://headf1rst.github.io/log/${lang}/`} />
         <meta property="og:type" content="blog" />
         <meta property="og:image" content="https://headf1rst.github.io/log/og-image.png" />
         <meta property="og:description" content={meta.description} />
 
-        <link rel="alternate" hrefLang="ko" href="https://headf1rst.github.io/log/ko" />
-        <link rel="alternate" hrefLang="en" href="https://headf1rst.github.io/log/en" />
-        <link rel="alternate" hrefLang="x-default" href="https://headf1rst.github.io/log/ko" />
+        <link rel="alternate" hrefLang="ko" href="https://headf1rst.github.io/log/ko/" />
+        <link rel="alternate" hrefLang="en" href="https://headf1rst.github.io/log/en/" />
+        <link rel="alternate" hrefLang="x-default" href="https://headf1rst.github.io/log/ko/" />
 
         <script
           type="application/ld+json"
